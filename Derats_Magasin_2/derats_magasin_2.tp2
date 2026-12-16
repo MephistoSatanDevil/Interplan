@@ -48,6 +48,26 @@ LANGUAGE ~English~	~English~
 	~Derats_Magasin_2/Languages/English/pxl2revn.tra~
 	~Derats_Magasin_2/Languages/English/Setup.tra~
 
+LANGUAGE ~Simplified Chinese~	~schinese~
+	~Derats_Magasin_2/Languages/schinese/Agenor.tra~
+	~Derats_Magasin_2/Languages/schinese/Cromwell.tra~
+	~Derats_Magasin_2/Languages/schinese/Iwd.tra~
+	~Derats_Magasin_2/Languages/schinese/Magasin2-chandelle.tra~
+	~Derats_Magasin_2/Languages/schinese/Magasin2-coffre.tra~
+	~Derats_Magasin_2/Languages/schinese/Magasin2-dillpater.tra~
+	~Derats_Magasin_2/Languages/schinese/Magasin2-discombulateur.tra~
+	~Derats_Magasin_2/Languages/schinese/Magasin2-objets.tra~
+	~Derats_Magasin_2/Languages/schinese/Magasin2-potions.tra~
+	~Derats_Magasin_2/Languages/schinese/Magasin2-sceptre.tra~
+	~Derats_Magasin_2/Languages/schinese/Magasin2-sorts.tra~
+	~Derats_Magasin_2/Languages/schinese/pxl2ctbd.tra~
+	~Derats_Magasin_2/Languages/schinese/pxl2clnt.tra~
+	~Derats_Magasin_2/Languages/schinese/pxl2lapi.tra~
+	~Derats_Magasin_2/Languages/schinese/pxl2forg.tra~
+	~Derats_Magasin_2/Languages/schinese/pxl2Maiq.tra~
+	~Derats_Magasin_2/Languages/schinese/pxl2revn.tra~
+	~Derats_Magasin_2/Languages/schinese/Setup.tra~
+
 BEGIN @33	DESIGNATED 33	LABEL Px_Interplan_Main
 REQUIRE_PREDICATE GAME_IS ~IWDEE BG2EE EET~ @9003
 
